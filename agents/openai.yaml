@@ -1,0 +1,13 @@
+interface:
+  display_name: "Blender 参考图特征还原"
+  short_description: "按原图和分镜还原可编辑场景，核对轮廓、接缝、覆盖层及特写中可见的结构"
+  default_prompt: "用 $rebuild-blender-features 按参考图还原这个 Blender 场景，从实渲找出各交付机位仍缺的结构，用对照图验证会左右形体判断的细节。"
+  icon_small: "assets/icon.svg"
+  icon_large: "assets/icon.svg"
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
