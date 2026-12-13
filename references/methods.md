@@ -25,7 +25,7 @@
 
 用可画出截面的词搜，例如“undercut cavity Blender Boolean”“peeling layer attached edge solidify”“overhanging rock ledge sculpt cross section”。原型名称可作为辅助词。寻找作者演示基形、截面或节点连接的部分，定位到章节、时间点、答复或源码函数。
 
-每个真正用到的方法留一行记录：
+需要复现教程或交接方法时，可用下表区分来源与自行设计的部分。
 
 | 目标偏差、来源与定位 | 作者实际演示的起始条件和操作 | 对应的 Blender 工具、节点或 API | 为本参考做的改动 | 已运行版本与看到的结果 |
 |---|---|---|---|---|
